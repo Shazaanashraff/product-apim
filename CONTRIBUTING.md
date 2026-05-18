@@ -1,7 +1,5 @@
 # Contributing to WSO2 API Manager
 
-## Overview
-
 ## Project Resources
 
 - **Home page:**           https://wso2.com/api-manager/
