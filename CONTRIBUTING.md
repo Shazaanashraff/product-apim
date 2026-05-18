@@ -27,8 +27,8 @@ To build the WSO2 API Manager distribution from source, follow these steps:
 
 WSO2 API Manager is built with many components. The source code for each component resides in its own repository. The two main components used within the product are:
 
-Core API Manager component: https://github.com/wso2/carbon-apimgt
-UI components: https://github.com/wso2/apim-apps
+- **Core API Manager component:** [wso2/carbon-apimgt](https://github.com/wso2/carbon-apimgt)
+- **UI components:** [wso2/apim-apps](https://github.com/wso2/apim-apps)
 
 Most product-related issues need to be fixed in these two components. Instructions for building each component can be found in the README files of their respective repositories.
 
